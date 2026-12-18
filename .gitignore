@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Virtual environment
+venv/
+.venv/
+env/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment & secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Bobot model yang tidak dibutuhkan untuk inferensi
+# (training_state.pth > 100 MB, melebihi batas file GitHub)
+Model_Checkpoints/training_state.pth
+Pretrained_Weights/pretrained_discriminator.pth
+
+# Hasil inferensi dari aplikasi
+Inference_Outputs/*
+!Inference_Outputs/.gitkeep
+
+# Dataset
+data/
+datasets/
+*.zip
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log

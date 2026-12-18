@@ -1,0 +1,5 @@
+Metode,Jumlah Uji,PSNR (dB),SSIM,LPIPS,Ketajaman (%)
+Interpolasi Bikubik 4x,599,22.83,0.5091,0.7528,22.0
+ESRGAN Pra-Latih,599,22.26,0.4954,0.3987,48.7
+ESRGAN Hasil Latih (EMA),599,21.6,0.4343,0.3736,75.3
+ESRGAN Akhir (Alpha 0.85),599,21.83,0.455,0.3622,68.2
